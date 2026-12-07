@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "zofrex/mirror-branch",
+    "synced_tag": "v1.0.4",
+    "synced_commit": "0be56f4c8077a288a635a491b306ba0bb1c810e6",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
